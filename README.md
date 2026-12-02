@@ -45,7 +45,7 @@ JDK: Java Development Kit
 
 Clone this repository:
 
-git clone 
+git clone https://github.com/senpriyankshu4-ai/mycode
 
 Open the project in your preferred Java IDE.
 
